@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "chestclaim",
+  "version": "${version}",
+  "name": "Chest Claim",
+  "description": "Crouch and right-click a chest with a shovel to claim it.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["me.chestclaim.ChestClaimMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
